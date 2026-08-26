@@ -1,0 +1,25 @@
+# DMIT 库存监控配置文件
+# 修改后重启程序生效。
+
+# 监控的 DMIT 商品列表页
+url: "https://www.dmit.io/cart.php"
+
+# 检查间隔（秒）。默认 1800 = 30 分钟；测试阶段可临时改为 30。
+interval_seconds: 1800
+
+request:
+  # 请求超时（秒）
+  timeout: 20
+  # 可选：追加/覆盖自定义请求头（与内置默认请求头合并）
+  # headers:
+  #   User-Agent: "..."
+
+# 监控的套餐列表（可同时监控多个）
+#   name:    套餐名称（用于显示、状态记录和通知）
+#   keyword: 匹配页面套餐标题的关键词（大小写不敏感；缺省时用 name）
+# pid 不写死在配置里，每次检查从页面动态解析。
+products:
+  - name: "LAX.AS3.Pro.TINY"
+    keyword: "LAX.AS3.Pro.TINY"
+  - name: "LAX.AS3.Pro.Pocket"
+    keyword: "LAX.AS3.Pro.Pocket"

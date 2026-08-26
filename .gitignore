@@ -1,0 +1,12 @@
+# 虚拟环境
+.venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 运行时生成：日志与状态（含个人监控状态，不入库）
+logs/
+state.json
+state.json.tmp
+state.json.corrupt-*
